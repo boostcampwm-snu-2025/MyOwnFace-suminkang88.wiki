@@ -98,4 +98,5 @@
 ---
 
 ## 9. 스케치
-
+![KakaoTalk_20251201_112930226](https://github.com/user-attachments/assets/2a6cae53-611b-4ac7-bbe9-cbef239df906)
+![KakaoTalk_20251201_112930226_01](https://github.com/user-attachments/assets/d187a41d-b842-4f78-b81a-1ac583cc5151)
